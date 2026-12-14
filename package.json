@@ -6,17 +6,23 @@
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js",
-    "migrate:emails": "node scripts/normalize-booking-emails.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "seed": "node src/seed/seed.js",
+    "test": "node tests/security-smoke.test.js"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "cloudinary": "^2.11.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
     "jose-cjs": "^6.2.3",
     "mongodb": "^7.10.0",
-    "nodemon": "^3.1.14"
+    "mongoose": "^9.13.4",
+    "multer": "^2.5.0",
+    "nodemon": "^3.1.14",
+    "zod": "^4.6.7"
   }
 }
